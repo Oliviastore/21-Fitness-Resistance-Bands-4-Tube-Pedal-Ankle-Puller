@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>21 Fitness Resistance Bands - EveryGood.id</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff6b00;
+        }
+        
+        .logo span {
+            color: #333;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #ff6b00;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 40px 0;
+            background: linear-gradient(to right, #fff 0%, #f8f8f8 100%);
+        }
+        
+        .hero-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .product-images {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .main-image {
+            width: 100%;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 15px;
+        }
+        
+        .main-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .thumbnail-container {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            padding: 10px 0;
+        }
+        
+        .thumbnail {
+            width: 80px;
+            height: 80px;
+            border-radius: 5px;
+            overflow: hidden;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+        
+        .thumbnail.active {
+            border-color: #ff6b00;
+        }
+        
+        .thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .product-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .product-title {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .product-description {
+            margin-bottom: 20px;
+            color: #666;
+        }
+        
+        .pricing {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .current-price {
+            font-size: 32px;
+            font-weight: bold;
+            color: #ff6b00;
+        }
+        
+        .original-price {
+            font-size: 20px;
+            color: #999;
+            text-decoration: line-through;
+        }
+        
+        .discount-badge {
+            background-color: #ff6b00;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        .urgency-timer {
+            background-color: rgba(255, 215, 0, 0.2);
+            border: 1px solid rgba(255, 215, 0, 0.5);
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        
+        .timer-title {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .timer-unit {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .timer-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff6b00;
+            background-color: rgba(255, 215, 0, 0.3);
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+        }
+        
+        .timer-label {
+            font-size: 12px;
+            margin-top: 5px;
+            color: #666;
+        }
+        
+        .features {
+            margin-bottom: 25px;
+        }
+        
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .feature i {
+            color: #ff6b00;
+        }
+        
+        .order-section {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .order-title {
+            font-size: 20px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        /* Benefits Section */
+        .benefits {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+            color: #333;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-card {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            font-size: 40px;
+            color: #ff6b00;
+            margin-bottom: 15px;
+        }
+        
+        .benefit-title {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .benefit-description {
+            color: #666;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 60px 0;
+            background-color: #f8f8f8;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #ff6b00;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .author-name {
+            font-weight: bold;
+            color: #333;
+        }
+        
+        /* FAQ Section */
+        .faq {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .faq-question {
+            padding: 20px;
+            background-color: #f8f8f8;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 500;
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s, padding 0.3s;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 20px;
+            max-height: 500px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 40px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: #ff6b00;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            color: #ccc;
+            font-size: 14px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content {
+                flex-direction: column;
+            }
+            
+            .product-images, .product-info {
+                width: 100%;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">EveryGood<span>.id</span></div>
+                <div class="nav-links">
+                    <a href="#home">Beranda</a>
+                    <a href="#features">Fitur</a>
+                    <a href="#testimonials">Testimoni</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="product-images">
+                    <div class="main-image">
+                        <img id="main-product-img" src="https://cdn.hotishop.com/assets/2021/12/f630c91239bcbf467be7b306c5998ca5.jpg" alt="21 Fitness Resistance Bands">
+                    </div>
+                    <div class="thumbnail-container">
+                        <div class="thumbnail active" data-img="https://cdn.hotishop.com/assets/2021/12/f630c91239bcbf467be7b306c5998ca5.jpg">
+                            <img src="https://cdn.hotishop.com/assets/2021/12/f630c91239bcbf467be7b306c5998ca5.jpg" alt="Thumbnail 1">
+                        </div>
+                        <div class="thumbnail" data-img="https://cdn.hotishop.com/image/2022/05/2c9b22fed11a7534eb0cad099342c9a8e6e74bd9d193e22e751d16afdb768e68-600.jpeg">
+                            <img src="https://cdn.hotishop.com/image/2022/05/2c9b22fed11a7534eb0cad099342c9a8e6e74bd9d193e22e751d16afdb768e68-600.jpeg" alt="Thumbnail 2">
+                        </div>
+                        <div class="thumbnail" data-img="https://cdn.hotishop.com/image/2022/05/d236536cc7efe548030ec24c8efa66b8d39b7a40505ef853919cfea1ae669e8f-600.jpeg">
+                            <img src="https://cdn.hotishop.com/image/2022/05/d236536cc7efe548030ec24c8efa66b8d39b7a40505ef853919cfea1ae669e8f-600.jpeg" alt="Thumbnail 3">
+                        </div>
+                        <div class="thumbnail" data-img="https://m.media-amazon.com/images/I/612n5WN1UfL._AC_.jpg">
+                            <img src="https://m.media-amazon.com/images/I/612n5WN1UfL._AC_.jpg" alt="Thumbnail 4">
+                        </div>
+                        <div class="thumbnail" data-img="https://cdn.hotishop.com/image/2022/05/0cab94d0798a2ba936fd2b8057e29986a98e5d981fd1ec9ad1193de9611dd58c-600.jpeg">
+                            <img src="https://cdn.hotishop.com/image/2022/05/0cab94d0798a2ba936fd2b8057e29986a98e5d981fd1ec9ad1193de9611dd58c-600.jpeg" alt="Thumbnail 5">
+                        </div>
+                        <div class="thumbnail" data-img="https://cdn.hotishop.com/image/2022/05/4cc0fc3e5f39fe95d4b512f9c4b7b42c5b2f281bf8b4e6f4d5e125012b12d025-700.jpeg">
+                            <img src="https://cdn.hotishop.com/image/2022/05/4cc0fc3e5f39fe95d4b512f9c4b7b42c5b2f281bf8b4e6f4d5e125012b12d025-700.jpeg" alt="Thumbnail 6">
+                        </div>
+                        <div class="thumbnail" data-img="https://cdn.hotishop.com/image/2022/05/840c37afc88ac05622a4150b14a39bfdcbd572f82ac75be382c184ea5c85c8e6-600.jpeg">
+                            <img src="https://cdn.hotishop.com/image/2022/05/840c37afc88ac05622a4150b14a39bfdcbd572f82ac75be382c184ea5c85c8e6-600.jpeg" alt="Thumbnail 7">
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h1 class="product-title">21 Fitness Resistance Bands - 4 Tube Pedal Ankle Puller</h1>
+                    <p class="product-description">Tingkatkan latihan kebugaran Anda dengan resistance bands serbaguna ini. Cocok untuk berbagai jenis latihan kekuatan, fleksibilitas, dan rehabilitasi.</p>
+                    
+                    <div class="pricing">
+                        <div class="current-price">Rp 155.000</div>
+                        <div class="original-price">Rp 303.921</div>
+                        <div class="discount-badge">49% OFF</div>
+                    </div>
+                    
+                    <div class="urgency-timer">
+                        <div class="timer-title">Penawaran khusus berakhir dalam:</div>
+                        <div class="timer">
+                            <div class="timer-unit">
+                                <div class="timer-value" id="hours">23</div>
+                                <div class="timer-label">Jam</div>
+                            </div>
+                            <div class="timer-unit">
+                                <div class="timer-value" id="minutes">59</div>
+                                <div class="timer-label">Menit</div>
+                            </div>
+                            <div class="timer-unit">
+                                <div class="timer-value" id="seconds">59</div>
+                                <div class="timer-label">Detik</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Set lengkap 21 resistance bands dengan berbagai tingkat ketahanan</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Termasuk ankle puller dan tube pedal untuk variasi latihan</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Bahan lateks berkualitas tinggi, tahan lama dan aman</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Cocok untuk pemula hingga profesional</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Portabel, mudah dibawa dan disimpan</span>
+                        </div>
+                    </div>
+                    
+                    <div class="order-section">
+                        <h3 class="order-title">Pesan Sekarang!</h3>
+                        <!-- OrderOnline Embed Code -->
+                        <div class="ooef">
+                            <form class="orderonline-embed-form" data-username="rara" data-product-slug="21-fitness-resistance-bands-4-tube-pedal-ankle-puller" data-product-id="690a251e87d81523a80f45fe" id="oo-embed-form-21-fitness-resistance-bands-4-tube-pedal-ankle-puller-9161" data-origin="orderonline">
+                                <div class="ooef-loader">
+                                    <style>
+                                        .ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}
+                                        @keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                        @-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                        .ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}
+                                        .ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}
+                                        .ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}
+                                        @-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                                        @keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                                    </style>
+                                    <div aria-live="polite" role="status"><div>Loading...</div></div>
+                                </div>
+                            </form>
+                        </div>
+                        <script>
+                            if (typeof xLogError != 'function') {
+                                var xLogError = function (error) {
+                                    var req = new XMLHttpRequest();
+                                    var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+                                    var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                                    req.open('POST', 'https://api.orderonline.id/log', true);
+                                    req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                                    req.send(params);
+                                };
+                            }
+                            try {
+                                if (typeof xEmbedScript != 'function') {
+                                    var xEmbedScript = function () {
+                                        !function(w, d, e, v, id, t, s) {
+                                            if (d.getElementById(id)) return;
+                                            t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                            s = d.getElementsByTagName(e)[0];
+                                            s.parentNode.insertBefore(t, s);
+                                        }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+                                    };
+                                }
+                                if (typeof xEmbedInit != 'function') {
+                                    var xEmbedInit = function (w, n) {
+                                        if (w.ooe) return;
+                                        n = w.ooe = function() {
+                                            n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                                        };
+                                        if (!w._ooe) w._ooe = n;
+                                        n.push = n;n.loaded = !0;n.version = '8.0.4';n.queue = [];
+                                    };
+                                }
+                                xEmbedInit(window);
+                                ooe('setup', 'redirect', 'https://rara.orderonline.id');
+                                ooe('init', '5f12ee789d8e8e5e870172ee', '690a251e87d81523a80f45fe', '690a251e87d81523a80f45ff', 'oo-embed-form-21-fitness-resistance-bands-4-tube-pedal-ankle-puller-9161', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":false,"triggerGtm":false});
+                                if (!window.jQuery) {
+                                    !function(w, d, e, v, id, t, s) {
+                                        if (d.getElementById(id)) return;
+                                        t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                        t.addEventListener('load', xEmbedScript);
+                                        s = d.getElementsByTagName(e)[0];
+                                        s.parentNode.insertBefore(t, s);
+                                    }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+                                } else {
+                                    xEmbedScript();
+                                }
+                            } catch (e) {
+                                xLogError(e);
+                                throw e;
+                            }
+                        </script>
+                        <!-- End OrderOnline Embed Code -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="features">
+        <div class="container">
+            <h2 class="section-title">Manfaat Resistance Bands</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3 class="benefit-title">Latihan Kekuatan</h3>
+                    <p class="benefit-description">Tingkatkan kekuatan otot dengan resistance yang dapat disesuaikan untuk berbagai kelompok otot.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3 class="benefit-title">Fleksibilitas</h3>
+                    <p class="benefit-description">Tingkatkan fleksibilitas dan rentang gerak dengan latihan peregangan yang efektif.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="benefit-title">Rehabilitasi</h3>
+                    <p class="benefit-description">Ideal untuk rehabilitasi cedera dengan resistance yang dapat dikontrol secara bertahap.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="benefit-title">Latihan di Rumah</h3>
+                    <p class="benefit-description">Sempurna untuk latihan di rumah tanpa memerlukan peralatan gym yang besar dan mahal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Apa Kata Pelanggan Kami</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Resistance bands ini benar-benar mengubah rutinitas latihan saya. Sangat serbaguna dan kualitasnya bagus. Harga yang sangat terjangkau untuk manfaat yang didapat."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-name">Andi Pratama</div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Saya menggunakan resistance bands ini untuk rehabilitasi setelah cedera lutut. Sangat membantu dan resistance-nya dapat disesuaikan sesuai kemampuan."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div class="author-name">Sari Dewi</div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Produk yang bagus! Saya suka variasi resistance yang berbeda, dari yang ringan sampai berat. Cocok untuk semua level kebugaran."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div class="author-name">Rizki Maulana</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Pertanyaan Umum</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Apakah resistance bands ini cocok untuk pemula?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ya, sangat cocok! Set ini mencakup berbagai tingkat resistance, dari yang sangat ringan untuk pemula hingga yang lebih berat untuk yang sudah berpengalaman.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Bagaimana cara merawat resistance bands?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Simpan di tempat yang sejuk dan kering, hindari paparan sinar matahari langsung. Jangan biarkan bands bersentuhan dengan minyak, lotion, atau bahan kimia lainnya. Bersihkan dengan kain lembab setelah digunakan.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Apakah produk ini aman untuk penderita alergi lateks?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Resistance bands ini terbuat dari lateks alami. Jika Anda memiliki alergi terhadap lateks, kami sarankan untuk tidak menggunakan produk ini atau menggunakan sarung tangan saat menggunakannya.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Berapa lama pengiriman biasanya?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Pengiriman biasanya memakan waktu 3-7 hari kerja tergantung lokasi pengiriman. Untuk area Jakarta dan sekitarnya, biasanya lebih cepat, sekitar 2-3 hari kerja.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EveryGood.id</h3>
+                    <p>Menyediakan produk kebugaran berkualitas dengan harga terjangkau untuk mendukung gaya hidup sehat masyarakat Indonesia.</p>
+                </div>
+                      <div class="copyright">
+                &copy; 2023 EveryGood.id. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Thumbnail Image Selection
+        document.querySelectorAll('.thumbnail').forEach(thumb => {
+            thumb.addEventListener('click', function() {
+                document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                document.getElementById('main-product-img').src = this.getAttribute('data-img');
+            });
+        });
+
+        // Countdown Timer
+        function updateTimer() {
+            const now = new Date();
+            const endOfDay = new Date();
+            endOfDay.setHours(23, 59, 59, 999);
+            
+            const diff = endOfDay - now;
+            
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        setInterval(updateTimer, 1000);
+        updateTimer();
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentNode;
+                item.classList.toggle('active');
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
